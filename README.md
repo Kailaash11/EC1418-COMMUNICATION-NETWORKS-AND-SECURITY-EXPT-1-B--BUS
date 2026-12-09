@@ -26,11 +26,13 @@ STEP 9: Select “add simple PDU” from tool bar and place it in source and des
 
 
 # NETWORK DIAGRAM
+<img width="1600" height="1600" alt="WhatsApp Image 2026-12-09 at 10 49 30 AM (2)" src="https://github.com/user-attachments/assets/58a1a0a0-9819-4f41-bb36-3231f66eb555" />
 
 
 
 
 # OUTPUT
+<img width="1600" height="1131" alt="WhatsApp Image 2026-12-09 at 10 49 29 AM" src="https://github.com/user-attachments/assets/9478adbd-58e1-477a-b82c-2eb85f41097c" />
 
 
 # RESULT
